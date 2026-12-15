@@ -1,0 +1,16 @@
+# Local files and credentials
+.DS_Store
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Rebuild with python3 tools/build.py --release
+/心动来信·课程与游戏.zip
+
+# Local drafting notes
+/tools/写作约定.md
